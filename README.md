@@ -39,7 +39,7 @@
 ## 🚀 Installation
 
 ### Option 1: Installer / Standalone `.exe` (Recommended)
-1. Go to the [Releases](https://github.com/sosoez11/Allclip/releases) page.
+1. Go to the [Releases](https://github.com) page.
 2. Download **`AllClip_Setup.exe`** (installer with desktop shortcut & Windows startup options) or portable **`AllClip.exe`** (`FFmpeg` is already bundled inside).
 3. Launch the app and press **`Alt + X`** to open the overlay.
 
